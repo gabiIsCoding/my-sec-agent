@@ -1,0 +1,23 @@
+[project]
+name = "my-sec-mcp"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]",
+    "edgartools",
+]
+
+[project.optional-dependencies]
+agents = [
+    "anthropic",
+    "python-dotenv",
+    "pyyaml",
+    "rich",
+]
+ui = [
+    "anthropic",
+    "python-dotenv",
+    "pyyaml",
+    "rich",
+    "chainlit",
+]

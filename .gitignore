@@ -1,0 +1,29 @@
+# secrets
+.env
+
+# virtual environment
+.venv/
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# chainlit auto-generated translations
+.chainlit/translations/
+
+# macos
+.DS_Store
+
+# build artifacts
+dist/
+*.egg-info/
+.pytest_cache/
+
+# test files
+test_tools.py
+
+# internal notes / experimental
+agents/QA.md
+agents/run_agent.py
