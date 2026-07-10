@@ -141,3 +141,5 @@ agents/                      # Agent (Part 2)
 pyproject.toml
 .env.example
 ```
+
+Teams auth smoke test after Claude login.
