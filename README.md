@@ -2,6 +2,8 @@
 
 An MCP server that gives AI assistants live access to SEC EDGAR filings — 10-K annual reports, 10-Q quarterly reports, and financial statement notes.
 
+Teams auth smoke test after Claude login.
+
 This repo has two independent parts:
 
 - **MCP server** — a standalone tool server. Connect it to any MCP-compatible client (Claude Desktop, Claude Code, Cursor, etc.) and ask questions directly through the client's interface.
